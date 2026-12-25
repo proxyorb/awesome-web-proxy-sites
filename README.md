@@ -118,6 +118,10 @@ UnblockWay is a free proxy site for accessing websites directly from your browse
 ![UnblockWay - Free Web Proxy](https://github.com/user-attachments/assets/ed651c35-599d-4fbf-833e-6046322c25da)
 
 
+## [AnyProxy](https://anyproxy.site/)
+
+AnyProxy is a free web proxy that opens a website in your browser tab. Paste a URL, pick a server in Singapore, Germany or the US, and start browsing with no install or account. The free version shows ads; a paid Pro plan removes them.
+
 # The Reality of Web Proxies in 2026
 
 A few important considerations:
